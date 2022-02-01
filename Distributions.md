@@ -4,11 +4,11 @@ A distribution that gives a constant value for all probability range.
 ## Uniform
 A distribution bounded by a min and a max value 
 
-|--|--|--|
+
 |parameter name|description|notes|
+|--|--|--|
 |min|the min of the distribution| must be less than or equal to max|
 |max| the max of the distriobuton| must be greater than or equal to min|
-|--|--|--|
 
 ## Triangular
 A distribution bounded by a min and a max with a most likely value.
