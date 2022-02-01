@@ -1,3 +1,18 @@
+The statistics library provides the ability to construct continuous distributions to support Monte Carlo analysis. A continuous distribution provides the ability to perform four basic functions:
+* Cumulative Density Function (CDF)
+* Probability Density Function (PDF)
+* Inverse Cumulative Density Function (InverseCDF)
+* Fit
+
+### CDF
+Provides the probability of a being greater than or equal to a provided value (non-exceedence probability). Produces values between 0 and 1.
+
+### PDF
+Provides the probability of a being equal to a provided value, this effectively represents the slope (or derivative) of the CDF at the value provided.
+
+### InverseCDF
+Provides the value produced off of the CDF that will not be equaled or exceeded for a given probability (non-exceedence probability). This is the workhorse of the Monte Carlo method. 
+
 ## Deterministic
 A distribution that gives a constant value for all probability range.
 
