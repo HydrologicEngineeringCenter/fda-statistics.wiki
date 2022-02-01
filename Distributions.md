@@ -13,6 +13,9 @@ Provides the probability of a being equal to a provided value, this effectively 
 ### InverseCDF
 Provides the value produced off of the CDF that will not be equaled or exceeded for a given probability (non-exceedence probability). This is the workhorse of the Monte Carlo method. 
 
+### Fit
+When provided a sample dataset, the Fit method will use method of moments to calculate summary statistics of the dataset that parameterize the given distribution. This is leveraged heavily to perform an analytical bootstrap.
+
 ## Deterministic
 A distribution that gives a constant value for all probability range.
 
