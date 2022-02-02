@@ -40,9 +40,9 @@ A distribution bounded by a min and a max with a most likely value.
 |most likely| the most likely value of the distribution|must be less than or equal to max, and greater than or equal to min|
 |max| the max of the distribution| must be greater than or equal to min|
 
-
-Probability Density Function	
-f(x∣A,B)=1B−A
+|function|formulation|
+|--|--|
+|Probability Density Function|$$f(x∣A,B)=1B−A$$|
 
 Cumulative Distribution Function	
 F(x∣A,B)=⎧⎩⎨⎪⎪0,x<Ax−AB−A,x∈[A,B)1,x≥B
