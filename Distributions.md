@@ -42,8 +42,8 @@ A distribution bounded by a min and a max with a most likely value.
 
 |function|formulation|
 |--|--|
-|Probability Density Function|$f(x, \middle∣ \, \A,B) = \dfrac{1}{B−A}$|
-![equation](http://www.sciweavers.org/tex2img.php?eq=%20f%28x%7Ca%2Cb%29%3D%5Cfrac%7B1%7D%7Bb-a%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+|Probability Density Function|![equation](http://www.sciweavers.org/tex2img.php?eq=%20f%28x%7Ca%2Cb%29%3D%5Cfrac%7B1%7D%7Bb-a%7D%20&bc=Transparent&fc=Black&im=jpg&fs=12&ff=arev&edit=0)|
+
 Cumulative Distribution Function	
 F(x∣A,B)=⎧⎩⎨⎪⎪0,x<Ax−AB−A,x∈[A,B)1,x≥B
 
