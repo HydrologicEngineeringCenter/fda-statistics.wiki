@@ -33,7 +33,7 @@ A distribution bounded by a min and a max value
 
 |function|formulation|
 |--|--|
-|PDF|![equation](http://www.sciweavers.org/tex2img.php?eq=%20f%28x%7Ca%2Cb%29%3D%5Cfrac%7B1%7D%7Bb-a%7D%20&bc=Black&fc=White&im=jpg&fs=12&ff=arev&edit=0)|
+|PDF|![equation](http://www.sciweavers.org/tex2img.php?eq=%20f%28x%7Ca%2Cb%29%3D%5Cfrac%7B1%7D%7Bb-a%7D%20&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)|
 |InverseCDF|![equation](http://www.sciweavers.org/tex2img.php?eq=%20%20f%27%20%28p%7Cmin%2Cmax%29%3D%20min%20%2B%20p%2A%28max%20-%20min%29&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)|
 
 
