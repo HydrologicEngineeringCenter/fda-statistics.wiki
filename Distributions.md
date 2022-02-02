@@ -42,7 +42,7 @@ A distribution bounded by a min and a max with a most likely value.
 
 |function|formulation|
 |--|--|
-|Probability Density Function|$$f(x∣A,B)=1B−A$$|
+|Probability Density Function|$f(x, \middle∣ \, \A,B) = \dfrac{1}{B−A}$|
 
 Cumulative Distribution Function	
 F(x∣A,B)=⎧⎩⎨⎪⎪0,x<Ax−AB−A,x∈[A,B)1,x≥B
