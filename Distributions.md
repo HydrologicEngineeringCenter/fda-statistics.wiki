@@ -18,6 +18,9 @@ When provided a sample dataset, the Fit method will use method of moments to cal
 
 ## Deterministic
 A distribution that gives a constant value for all probability range.
+|parameter name|description|notes|
+|--|--|--|
+|value| the value of the distribution| must be less than or equal to max|
 
 ## Uniform
 A distribution bounded by a min and a max value 
@@ -31,12 +34,31 @@ A distribution bounded by a min and a max value
 ## Triangular
 A distribution bounded by a min and a max with a most likely value.
 
+|parameter name|description|notes|
+|--|--|--|
+|min| the min of the distribution| must be less than or equal to max|
+|most likely| the most likely value of the distribution|must be less than or equal to max, and greater than or equal to min|
+|max| the max of the distribution| must be greater than or equal to min|
+
 ## Normal
 https://www.researchgate.net/publication/46462650_A_New_Approximation_to_the_Normal_Distribution_Quantile_Function
-
+|parameter name|description|notes|
+|--|--|--|
+|mean| the mean of the distribution| n/a|
+|standard deviation| the standard deviation of the distribution| warnings if standard deviation is zero.|
 
 ## LogNormal
 returns the log of the standard normal shifted by the mean and scaled by the standard deviation. standard deviation must be greater than 0.
+|parameter name|description|notes|
+|--|--|--|
+|mean| the mean of the distribution| n/a|
+|standard deviation| the standard deviation of the distribution| must be greater than zero|
 
 ## LogPearsonIII
 https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/WR008i005p01251
+
+|parameter name|description|notes|
+|--|--|--|
+|mean| the mean of the distribution| must be less than or equal to 5|
+|standard deviation| the standard deviation of the distribution| must be greater than zero and less than 3|
+|skew| the skew of the distribution| must be between -3 and 3|
